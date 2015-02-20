@@ -1,4 +1,4 @@
-The assignments can be seen as consisting of two parts:
+**The assignments can be seen as consisting of two parts**
 
 ## The Front
 
